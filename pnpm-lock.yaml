@@ -9,7 +9,7 @@ importers:
   .:
     dependencies:
       '@iconify-json/lucide':
-        specifier: ^1.2.160
+        specifier: ^1.2.161
         version: 1.2.161
       '@iconify-json/mdi':
         specifier: ^1.2.3
